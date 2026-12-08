@@ -1,0 +1,11 @@
+.character-studio-modal { font-family: var(--font-ui); color: var(--text); --fs-label: 11px; --fs-ui: 13px; --fs-body: 13px; --fs-display: 26px; --workspace-accent: rgb(var(--text-rgb)); }
+.character-studio-modal .ant-modal-container { background: var(--canvas-node-menu-bg); }
+.character-studio-modal .ant-modal-body { max-height: calc(100dvh - 48px); overflow: auto; }
+.character-studio-modal input, .character-studio-modal textarea, .character-studio-modal button { font-family: inherit; }
+.character-card-content { height: 100%; display: flex; flex-direction: column; min-height: 0; padding: 8px; gap: 8px; font-family: var(--font-ui); }
+.character-card-cover { flex: 1; min-height: 0; width: 100%; overflow: hidden; border: 0; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.character-card-caption { display: flex; flex-direction: column; font-size: 13px; gap: 4px; }
+.character-card-caption span, .character-card-status { font-size: 11px; color: var(--text-muted); }
+.character-card-status { display: flex; justify-content: space-between; gap: 8px; }
+.character-card-status span { display: inline-flex; align-items: center; gap: 4px; }
+.character-extra-fields { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 16px; display: grid; gap: 12px; }

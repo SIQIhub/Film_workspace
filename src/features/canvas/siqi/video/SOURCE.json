@@ -1,0 +1,206 @@
+[
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-choose-effect-picker.tsx",
+    "sha256": "b120368340ad306f111c38ec544be9015937c4a5b38ddbc945c46372aa7331a0",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-choose-effect-picker.tsx",
+    "adaptations": "原内部组件迁入；类型、素材地址、主题与弹层入口使用宿主适配，保留现有节点外壳和定位。增强/深度确认现接持久渠道执行器，平台报价与账号余额未伪装迁入。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-choose-motion-picker.tsx",
+    "sha256": "b53f35c570972da96a8876294addfd8033f9dea26fdbd069e9b09d269325deb8",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-choose-motion-picker.tsx",
+    "adaptations": "原内部组件迁入；类型、素材地址、主题与弹层入口使用宿主适配，保留现有节点外壳和定位。增强/深度确认现接持久渠道执行器，平台报价与账号余额未伪装迁入。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-preset-picker.tsx",
+    "sha256": "0fe38555985fe983633c1b80aa7d81146f8ff8f3a35b17edc2b10e4dade61728",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-preset-picker.tsx",
+    "adaptations": "原内部组件迁入；类型、素材地址、主题与弹层入口使用宿主适配，保留现有节点外壳和定位。增强/深度确认现接持久渠道执行器，平台报价与账号余额未伪装迁入。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-subtitle-overlay.tsx",
+    "sha256": "bb65dae822b15db324a831f5ce3b2c3edb25abcb274735f21016cd8058cad40e",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-subtitle-overlay.tsx",
+    "adaptations": "原内部组件迁入；类型、素材地址、主题与弹层入口使用宿主适配，保留现有节点外壳和定位。增强/深度确认现接持久渠道执行器，平台报价与账号余额未伪装迁入。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-subtitle-text.tsx",
+    "sha256": "2a3d0467f079325c1de379bc1928386d6b6d7d30b562c549aecd9948307c395a",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-subtitle-text.tsx",
+    "adaptations": "原内部组件迁入；类型、素材地址、主题与弹层入口使用宿主适配，保留现有节点外壳和定位。增强/深度确认现接持久渠道执行器，平台报价与账号余额未伪装迁入。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-video-depth-dialog.tsx",
+    "sha256": "2e11bf311dc42023b806ce9c85a22ceb69580e69f09e69ac88a58f650f42d22c",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-video-depth-dialog.tsx",
+    "adaptations": "原内部组件迁入；类型、素材地址、主题与弹层入口使用宿主适配，保留现有节点外壳和定位。增强/深度确认现接持久渠道执行器，平台报价与账号余额未伪装迁入。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-video-enhance-dialog.tsx",
+    "sha256": "602c7f0ef6178f2095f55ac637848da2227c781cfe1194c6f938d93c9dd288f9",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-video-enhance-dialog.tsx",
+    "adaptations": "原内部组件迁入；类型、素材地址、主题与弹层入口使用宿主适配，保留现有节点外壳和定位。增强/深度确认现接持久渠道执行器，平台报价与账号余额未伪装迁入。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-video-frame-dialog.tsx",
+    "sha256": "875e62d675553341791ac0cef98bbf98d2e55058e7c06ffca321631ab5d281fd",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-video-frame-dialog.tsx",
+    "adaptations": "原内部组件迁入；类型、素材地址、主题与弹层入口使用宿主适配，保留现有节点外壳和定位。增强/深度确认现接持久渠道执行器，平台报价与账号余额未伪装迁入。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-video-prompt-tools.tsx",
+    "sha256": "31abc3add7e6cae42f01b86100b6d7e82ba0d01e117e79b4c31c436b866488c1",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-video-prompt-tools.tsx",
+    "adaptations": "原内部组件迁入；类型、素材地址、主题与弹层入口使用宿主适配，保留现有节点外壳和定位。增强/深度确认现接持久渠道执行器，平台报价与账号余额未伪装迁入。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-video-segment-dialog.tsx",
+    "sha256": "d9a7be709e022125550432ec9bb721125d292f3d54179418a9d867ca77e9168a",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-video-segment-dialog.tsx",
+    "adaptations": "原内部组件迁入；类型、素材地址、主题与弹层入口使用宿主适配，保留现有节点外壳和定位。增强/深度确认现接持久渠道执行器，平台报价与账号余额未伪装迁入。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\video-settings-panel.tsx",
+    "sha256": "4f5e173af7c6b4e11786c9b44d56d9e05469a4c2c997d4f5010e4faa1298f5ce",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\video-settings-panel.tsx",
+    "adaptations": "参数内部组件迁入，能力与模型选择接当前渠道目录；不引入源登录或另一个 store。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-video-frame.ts",
+    "sha256": "fdf674e0f6ca313e8993f671cf95be3c9b3aa8dc9c2fd86a5df9d829c7c1fa71",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-video-frame.ts",
+    "adaptations": "保留原时间与提帧参数函数，执行复用当前 Mediabunny 和素材持久化。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\prompts\\video-remake.ts",
+    "sha256": "31c723f5064200c584e8117a82ef2b9ceb9db599349a5ed1b34e9c781f1652eb",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\video-remake-prompt.ts",
+    "adaptations": "原复刻提示词迁入，草稿创建使用现有图事务，不自动付费生成。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-video-enhance.ts",
+    "sha256": "b42bb09c90776eb999afe513aa07849e51f07b295d1adf6aa6c8d260d32c3dc7",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\video-enhance-source.ts",
+    "adaptations": "保留源分辨率、源尺寸与时长限制逻辑，类型改接宿主 processing 模型声明。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-video-depth.ts",
+    "sha256": "4ceb9f36179093e7638796160e55ecfdafbeecbd8e0538c1b7d182e9aa068429",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\video-processing-adapter.ts",
+    "adaptations": "深度参数与 source maximum 600 秒接宿主目录；增强与深度分开，不把本地图片深度模型冒充云视频深度。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\model-capabilities.ts",
+    "sha256": "1fb646747ba1d37670f84305e86f5c8c8ab7699911fc1191999610630755117a",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\channels\\domain\\profile.ts",
+    "adaptations": "processing operation/fps policy/options/source duration 迁为现有 ChannelProfileV2 模型可选元数据；经过向导候选、审阅、保存与目录保留。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\plugin-packages\\volcengine-mediakit\\manifest.json",
+    "sha256": "83da1e88edb468e5f05cacd8c189f679c05a27a6f7593172382ea19c9e276333",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\channels\\presets\\volcengineMediaKit.ts",
+    "adaptations": "迁实际 enhance-video-generative POST、task_id、GET tasks、completed/failed、result.video_url、client_token 与参数；只提供显式配置模板，不自动启用或提交任务。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\plugin-packages\\volcengine-mediakit-depth\\manifest.json",
+    "sha256": "f98450e5b3a05e4338e7c9f8f62337db8e1c29ade25ed233ee6bea9fbca2dacb",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\channels\\presets\\volcengineMediaKit.ts",
+    "adaptations": "迁真实 video-depth POST 与固定 standard model、client_token、轮询及结果字段；源 enabled:false，宿主仍须用户显式添加渠道并配置凭据。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\backend\\internal\\app\\video_processing.go",
+    "sha256": "c5058c791bb0870e5c7d10d478a86d5509ffa6fe287b32495d5279cb4c433e52",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\video-processing-execution.ts",
+    "adaptations": "将源原件资格、处理参数、独立结果与任务状态语义适配到现有渠道任务/图事务/素材存储；直接供应商渠道不复制 SIQI 平台账户计费。加持久回执绑定、项目归属及未知任务防重复提交。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\backend\\internal\\protocol\\volcengine_mediakit_test.go",
+    "sha256": "a27034ecdaea91bd57eb882b57545771e95b261989f689e69c6a543d08c87ea9",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\video-processing-execution.test.ts",
+    "adaptations": "作为实际协议取证来源；宿主专项验证真实请求组装、轮询、字节持久化、取消后取回、失败、归属与防重复提交。测试 transport 隔离，不是付费厂商实测。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\backend\\internal\\tools\\seed\\tools.json",
+    "sha256": "f31c38d3576b87292b805f04607ca1f308391c353cfae9e84926a338a29eac9b",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\video-tools.json",
+    "adaptations": "提取源 motion 33 项及原 ID/标签/提示词/资源字段；源种子没有 effect 条目，未杜撰。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\tool-registry\\definitions\\node-hover-tools.tsx",
+    "sha256": "2fa9204e404867317d3b48260e6928de65a8005b7356f602ff0b395b7a4dd602",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-video-toolbar-tools.ts",
+    "adaptations": "迁视频动作分组顺序与章节；成功导入视频可复刻，上传中/失败禁止。补生成设置，版本/字幕按数据出现。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-node-toolbar.tsx",
+    "sha256": "8624de3be7853485943bb216b559ea58161ac28d601be8b4cddd7dc12da1280f",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\overlays\\SiqiVideoToolbarMenus.tsx",
+    "adaptations": "迁视频分组展示与内部菜单逻辑，复用已有迁入的 NodeDockMenuButton；NodeToolbar仅增加视频分支，继续使用宿主 SafeNodeToolbar、主题和定位。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-node-media-content.tsx",
+    "sha256": "ca547d9be15de41091224364335957015767177ac54ec029bbaa90740962142b",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\SiqiVideoPreview.tsx",
+    "adaptations": "迁静态预览/播放激活/离屏暂停/字幕语义；本轮补静态预览不抢拖动、播放键单独nodrag，保持当前播放器外观。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\video-player.tsx",
+    "sha256": "df7ef58898a39fc48297be27d64e1ff4184623454415dacafabb26a3a1a8145f",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\SiqiVideoPreview.tsx",
+    "adaptations": "按源只隔离播放器控件、不隔离画面的事件合同适配宿主原生video controls；原生mousedown在缩放后的底部控件区拦截，其他画面事件交React Flow，未把源Vidstack外观整套替换进宿主。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-video-hover-preview.ts",
+    "sha256": "544dde7db22e2931715ef7e1f02a37621437211b38b7d888d2709a0538ec5f6d",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\canvas-video-hover-preview.ts",
+    "adaptations": "迁入350ms/3秒悬停生命周期和单解码器；适配ReactFlow视口transform取消。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\video-poster.ts",
+    "sha256": "9611f455a878ca7a7f5ec1a037ca1a32489f24519baee25d811441f605e222d9",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\video-poster.ts",
+    "adaptations": "迁入串行首帧捕获、音轨探测；视频首帧交宿主asset-media保存。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-node-size.ts",
+    "sha256": "8d1c96d16cd41648c3c020e64893d94cb558291639153541a5802531a3ff62de",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\video-preview-lifecycle.ts",
+    "adaptations": "迁入视频比例修正语义；保留旧自定义尺寸和手动锁定，元数据观察不增加撤销步骤。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-video-remake.ts",
+    "sha256": "668fa3e1ee9c0ee9f2e494539cf7020885905d032cb3c99fd0e139a35e20756a",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\application\\videoToolbarOperations.ts",
+    "adaptations": "复刻成功导入/生成视频，回溯图片角色与唯一分镜笔记；使用宿主图事务创建草稿。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-video-regeneration.ts",
+    "sha256": "e689e1a4a7594cf642d9f169cb3fce6ada77ba09dd6c49410e9071ee20ff7f3b",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\application\\videoVersionOperations.ts",
+    "adaptations": "采用、删除历史版本记录、提取独立节点接现有结果归属和图事务，保护共享原件。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\backend\\internal\\app\\video_model_presets.json",
+    "sha256": "49d91fa38de845e3c705c5e706959f883a282a9b58270f12016ee74d133e1979",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\video\\video-model-presets.json",
+    "adaptations": "逐字节迁入完整模型限制；片段和生成提交前共同验证参考时长。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-video-reference-mode.ts",
+    "sha256": "f06bc225f963bad5dc1001bc1956c77e799a93bb71b1e16f4b07b22e3994d838",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\application\\videoComposerRequest.ts",
+    "adaptations": "参考模式、首尾帧选择适配宿主声明槽位，实际选定模式贯穿组装、网关和运行时。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\backend\\internal\\tools\\tool_mention.go",
+    "sha256": "a5c9b27dd2bb0698e5b923a2dfe8bead50de522e009bf2c689fdcbd6c28d0644",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\application\\generation\\videoRequest.ts",
+    "adaptations": "工具提示词解析接本地素材库与原运镜种子，校验启用状态、类型、空正文和嵌套令牌。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-node-prompt-panel.tsx",
+    "sha256": "37083e19e340b2c8f1050f87d4abe3c9ae00f9f0c48ad58999744d6280e8074a",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\application\\videoToolbarOperations.ts",
+    "adaptations": "生成设置保留宿主生成器/结果分离架构；已有生成器复用，导入视频建立一次关联草稿，不自动调用。"
+  }
+]

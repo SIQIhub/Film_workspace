@@ -1,0 +1,9 @@
+.siqi-video-dialog { --video-segment-preview-max-height: 42vh; }
+.canvas-video-preview-play { background: var(--canvas-node-bg); border: 1px solid var(--canvas-node-border); color: var(--canvas-node-text); }
+.node-composer--video .canvas-video-frame-pair { display:flex; align-items:center; gap:8px; padding:6px 0; }
+.node-composer--video .canvas-video-frame-trigger { display:flex; flex:1; min-width:0; gap:6px; align-items:center; padding:6px 8px; border:1px solid var(--canvas-node-border); border-radius:8px; }
+.node-composer--video .canvas-video-frame-label { display:block; opacity:.55; margin-bottom:4px; }
+.node-composer--video .canvas-video-frame-swap { flex:none; padding:6px; }
+.node-composer--video .canvas-video-frame-swap svg { width:16px; height:16px; }
+.node-composer--video .canvas-video-frame-swap:disabled { opacity:.3; }
+.siqi-video-settings { font-family:inherit; font-size:13px; }

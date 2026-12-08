@@ -1,0 +1,16 @@
+.node-frame--batch > .node-handle[data-handleid="target"] { opacity: 0; pointer-events: none; }
+.siqi-batch-content { height: 100%; overflow: visible !important; }
+.siqi-batch-content .batch-column-handle { display: grid; place-items: center; border-radius: 50%; font-family: var(--font-ui); font-size: 12px; }
+.siqi-batch-content [data-canvas-batch-table] { font-family: var(--font-ui); }
+.siqi-batch-content [data-canvas-batch-table] input,
+.siqi-batch-content [data-canvas-batch-table] textarea { font-family: inherit; }
+.siqi-batch-content .canvas-batch-thumbnail { overflow: hidden; }
+
+.batch-video-table { display: flex; flex-direction: column; gap: 14px; height: 100%; padding: 14px; overflow: auto; font-size: 13px; }
+.batch-video-table__controls, .batch-video-table__actions { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; }
+.batch-video-table__controls { border: 0; padding: 0; margin: 0; }
+.batch-video-table__controls label { display: grid; gap: 4px; min-width: 88px; }
+.batch-video-table table { width: 100%; border-collapse: collapse; text-align: left; }
+.batch-video-table th, .batch-video-table td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.batch-video-table th { background: var(--hover); color: var(--text-muted); font-size: 12px; }
+.batch-video-table .ui-btn { white-space: nowrap; }

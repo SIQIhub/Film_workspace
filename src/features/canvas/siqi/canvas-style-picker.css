@@ -1,0 +1,204 @@
+.canvas-node-toolbar-menu-stack {
+    display: flex;
+    flex-direction: column;
+}
+.node-composer--image .canvas-node-composer-editor {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: var(--r-md);
+    background: transparent;
+    padding-inline: var(--space-1);
+}
+.node-composer--image.node-composer--expanded {
+    width: 100%;
+    border: 0;
+    box-shadow: none;
+    animation: none;
+}
+.siqi-expanded-image-prompt {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    position: relative;
+}
+.siqi-expanded-image-prompt > .node-composer--expanded {
+    display: flex;
+    min-height: 0;
+    flex: 1;
+    flex-direction: column;
+    overflow-y: auto;
+    padding-bottom: 20px;
+}
+.siqi-expanded-image-prompt .canvas-node-composer-header {
+    padding-right: 36px;
+}
+.siqi-expanded-image-prompt .canvas-node-composer-editor {
+    flex: 1 0 auto;
+}
+.canvas-resource-mention-search > button {
+    display: grid;
+    place-items: center;
+    flex: none;
+    min-width: 28px;
+    min-height: 28px;
+    border-radius: var(--r-md);
+    color: var(--cn-muted);
+}
+.canvas-resource-mention-search > button:is(:hover, :focus-visible) {
+    color: var(--cn-text);
+    background: var(--surface-hover);
+}
+.node-composer--image button.node-composer__send:disabled:not([aria-busy="true"]) {
+    cursor: not-allowed;
+}
+.node-composer--image .canvas-node-composer-header,
+.node-composer--image .node-composer__bar {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+.node-composer--image .canvas-node-composer-header > * {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+.node-composer--image .canvas-node-composer-header-tools {
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+    margin-inline-start: auto;
+}
+.node-composer--image .canvas-node-composer-header-tools:not(:empty) + .canvas-node-composer-window-tools::before {
+    display: block;
+}
+.node-composer--image .node-composer__params {
+    flex: 1 0 auto;
+}
+.node-composer--image .node-composer__params > .composer-chip {
+    flex: none;
+    max-width: none;
+    white-space: nowrap;
+}
+.canvas-node-toolbar-menu-style .canvas-node-toolbar-menu-stack {
+    width: min(40rem, calc(100vw - 32px));
+    overflow: hidden;
+    border: 1px solid var(--workspace-overlay-border, var(--dock-border));
+    border-radius: var(--r-md);
+    background: var(--workspace-overlay-bg-strong, var(--popover));
+}
+
+.canvas-node-toolbar-menu .col-feed-tabs,
+.canvas-node-toolbar-menu .col-tag-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1);
+}
+.canvas-node-toolbar-menu .col-feed-tab,
+.canvas-node-toolbar-menu .col-tag-chip {
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--r-md);
+    font-size: var(--fs-caption);
+}
+.canvas-node-toolbar-menu button.on {
+    background: var(--surface-active);
+    color: var(--foreground);
+}
+.canvas-node-toolbar-menu .asset-filter-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+}
+.canvas-node-toolbar-menu .asset-search {
+    min-width: 0;
+    width: 100%;
+    background: transparent;
+    font-size: var(--fs-caption);
+}
+
+.canvas-node-tool-controls-inline .canvas-node-fixed-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-1);
+    height: calc(var(--space-6) + var(--space-1));
+    max-width: 7rem;
+    padding: 0 var(--space-2);
+    border-radius: var(--r-md);
+    font-size: var(--fs-ui);
+    font-weight: 500;
+    line-height: 1;
+}
+.canvas-node-tool-controls-inline .canvas-node-fixed-chip > svg {
+    width: var(--space-4);
+    height: var(--space-4);
+    flex-shrink: 0;
+}
+
+    .canvas-prompt-modal-resize-width,
+    .canvas-prompt-modal-resize-height {
+        position: absolute;
+        z-index: 20;
+        display: grid;
+        place-items: center;
+        border: 0;
+        border-radius: var(--r-full);
+        background: transparent;
+        padding: 0;
+        touch-action: none;
+        opacity: 0.38;
+        transition:
+            opacity var(--motion-fast) ease-out,
+            background-color var(--motion-fast) ease-out;
+    }
+
+    .canvas-prompt-modal-resize-width {
+        top: 50%;
+        right: 0;
+        width: 22px;
+        height: 88px;
+        cursor: ew-resize;
+        transform: translateY(-50%);
+    }
+
+    .canvas-prompt-modal-resize-height {
+        bottom: 0;
+        left: 50%;
+        width: 88px;
+        height: 22px;
+        cursor: ns-resize;
+        transform: translateX(-50%);
+    }
+
+    .canvas-prompt-modal-resize-width > span {
+        width: 3px;
+        height: var(--space-8);
+        border-radius: var(--r-full);
+        background: var(--prompt-resize-accent, var(--foreground));
+    }
+
+    .canvas-prompt-modal-resize-height > span {
+        width: var(--space-8);
+        height: 3px;
+        border-radius: var(--r-full);
+        background: var(--prompt-resize-accent, var(--foreground));
+    }
+
+    .canvas-prompt-modal-resize-width:hover,
+    .canvas-prompt-modal-resize-width:active,
+    .canvas-prompt-modal-resize-height:hover,
+    .canvas-prompt-modal-resize-height:active,
+    .canvas-prompt-modal-resize-width:focus-visible,
+    .canvas-prompt-modal-resize-height:focus-visible {
+        opacity: 0.9;
+        outline: 2px solid var(--prompt-resize-accent, var(--ring));
+        outline-offset: -2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .canvas-prompt-modal-resize-width,
+        .canvas-prompt-modal-resize-height {
+            transition: none;
+        }
+    }
+

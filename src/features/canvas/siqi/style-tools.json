@@ -1,0 +1,317 @@
+[
+  {
+    "id": 1,
+    "labelEn": "period_idol",
+    "label": "古装偶像",
+    "tag": "period",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/period_idol/cover.webp"
+  },
+  {
+    "id": 2,
+    "labelEn": "palace_intrigue",
+    "label": "宫廷权谋",
+    "tag": "period",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/palace_intrigue/cover.webp"
+  },
+  {
+    "id": 3,
+    "labelEn": "wuxia",
+    "label": "武侠江湖",
+    "tag": "period",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/wuxia/cover.webp"
+  },
+  {
+    "id": 4,
+    "labelEn": "cn_urban",
+    "label": "国产都市",
+    "tag": "city",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/cn_urban/cover.webp"
+  },
+  {
+    "id": 5,
+    "labelEn": "urban_romance",
+    "label": "都市情感",
+    "tag": "city",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/urban_romance/cover.webp"
+  },
+  {
+    "id": 6,
+    "labelEn": "crime_suspense",
+    "label": "现实悬疑",
+    "tag": "city",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/crime_suspense/cover.webp"
+  },
+  {
+    "id": 7,
+    "labelEn": "korean_muted",
+    "label": "韩国冷淡",
+    "tag": "city",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/korean_muted/cover.webp"
+  },
+  {
+    "id": 8,
+    "labelEn": "nineties",
+    "label": "90年代",
+    "tag": "decade",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/nineties/cover.webp"
+  },
+  {
+    "id": 9,
+    "labelEn": "golden_age",
+    "label": "黄金时代",
+    "tag": "decade",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/golden_age/cover.webp"
+  },
+  {
+    "id": 10,
+    "labelEn": "documentary_realism",
+    "label": "纪实写实",
+    "tag": "decade",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/documentary_realism/cover.webp"
+  },
+  {
+    "id": 11,
+    "labelEn": "retro_narrative",
+    "label": "复古叙事",
+    "tag": "decade",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/retro_narrative/cover.webp"
+  },
+  {
+    "id": 12,
+    "labelEn": "american_nineties",
+    "label": "美式90",
+    "tag": "decade",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/american_nineties/cover.webp"
+  },
+  {
+    "id": 13,
+    "labelEn": "showa_monochrome",
+    "label": "昭和黑白",
+    "tag": "decade",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/showa_monochrome/cover.webp"
+  },
+  {
+    "id": 14,
+    "labelEn": "vintage_industrial",
+    "label": "老式工业",
+    "tag": "decade",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/vintage_industrial/cover.webp"
+  },
+  {
+    "id": 15,
+    "labelEn": "sixties_poster",
+    "label": "60海报",
+    "tag": "decade",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/sixties_poster/cover.webp"
+  },
+  {
+    "id": 16,
+    "labelEn": "hk_retro",
+    "label": "复古港片",
+    "tag": "decade",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/hk_retro/cover.webp"
+  },
+  {
+    "id": 17,
+    "labelEn": "retro_film",
+    "label": "复古胶片",
+    "tag": "decade",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/retro_film/cover.webp"
+  },
+  {
+    "id": 18,
+    "labelEn": "healing_life",
+    "label": "生活治愈",
+    "tag": "life",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/healing_life/cover.webp"
+  },
+  {
+    "id": 19,
+    "labelEn": "youth_film",
+    "label": "青春胶片",
+    "tag": "life",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/youth_film/cover.webp"
+  },
+  {
+    "id": 20,
+    "labelEn": "atompunk",
+    "label": "原子朋克",
+    "tag": "science_fiction",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/atompunk/cover.webp"
+  },
+  {
+    "id": 21,
+    "labelEn": "neon_punk",
+    "label": "霓虹朋克",
+    "tag": "science_fiction",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/neon_punk/cover.webp"
+  },
+  {
+    "id": 22,
+    "labelEn": "hard_scifi",
+    "label": "硬核科幻",
+    "tag": "science_fiction",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/hard_scifi/cover.webp"
+  },
+  {
+    "id": 23,
+    "labelEn": "steampunk",
+    "label": "蒸汽朋克",
+    "tag": "science_fiction",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/steampunk/cover.webp"
+  },
+  {
+    "id": 24,
+    "labelEn": "biopunk",
+    "label": "血肉朋克",
+    "tag": "science_fiction",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/biopunk/cover.webp"
+  },
+  {
+    "id": 25,
+    "labelEn": "psychological_horror",
+    "label": "心理恐怖",
+    "tag": "type",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/psychological_horror/cover.webp"
+  },
+  {
+    "id": 26,
+    "labelEn": "cult_film",
+    "label": "邪典cult",
+    "tag": "type",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/cult_film/cover.webp"
+  },
+  {
+    "id": 27,
+    "labelEn": "modern_warfare",
+    "label": "现代战争",
+    "tag": "type",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/modern_warfare/cover.webp"
+  },
+  {
+    "id": 28,
+    "labelEn": "wasteland_road",
+    "label": "荒野公路",
+    "tag": "type",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/wasteland_road/cover.webp"
+  },
+  {
+    "id": 29,
+    "labelEn": "western_cowboy",
+    "label": "西部牛仔",
+    "tag": "type",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/western_cowboy/cover.webp"
+  },
+  {
+    "id": 30,
+    "labelEn": "neo_chinese",
+    "label": "新兴中式",
+    "tag": "poetic",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/neo_chinese/cover.webp"
+  },
+  {
+    "id": 31,
+    "labelEn": "high_key_absurd",
+    "label": "高调荒诞",
+    "tag": "poetic",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/high_key_absurd/cover.webp"
+  },
+  {
+    "id": 32,
+    "labelEn": "shanghai_animation",
+    "label": "上美动漫",
+    "tag": "animation",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/shanghai_animation/cover.webp"
+  },
+  {
+    "id": 33,
+    "labelEn": "otomo_akira",
+    "label": "大友克洋",
+    "tag": "animation",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/otomo_akira/cover.webp"
+  },
+  {
+    "id": 34,
+    "labelEn": "stop_motion",
+    "label": "定格动画",
+    "tag": "animation",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/stop_motion/cover.webp"
+  },
+  {
+    "id": 35,
+    "labelEn": "claymation",
+    "label": "黏土动画",
+    "tag": "animation",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/claymation/cover.webp"
+  },
+  {
+    "id": 36,
+    "labelEn": "chinese_ink",
+    "label": "中式水墨",
+    "tag": "drawing",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/chinese_ink/cover.webp"
+  },
+  {
+    "id": 37,
+    "labelEn": "ukiyo_e",
+    "label": "浮世绘风",
+    "tag": "drawing",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/ukiyo_e/cover.webp"
+  },
+  {
+    "id": 38,
+    "labelEn": "shadow_puppet",
+    "label": "传统皮影",
+    "tag": "drawing",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/shadow_puppet/cover.webp"
+  },
+  {
+    "id": 39,
+    "labelEn": "egyptian_mural",
+    "label": "埃及壁画",
+    "tag": "drawing",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/egyptian_mural/cover.webp"
+  },
+  {
+    "id": 40,
+    "labelEn": "minimal_illustration",
+    "label": "简约插画",
+    "tag": "drawing",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/minimal_illustration/cover.webp"
+  },
+  {
+    "id": 41,
+    "labelEn": "dali_surreal",
+    "label": "荒诞达利",
+    "tag": "drawing",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/dali_surreal/cover.webp"
+  },
+  {
+    "id": 42,
+    "labelEn": "game_concept",
+    "label": "游戏概念",
+    "tag": "drawing",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/game_concept/cover.webp"
+  },
+  {
+    "id": 43,
+    "labelEn": "chinese_myth",
+    "label": "传统神话",
+    "tag": "myth",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/chinese_myth/cover.webp"
+  },
+  {
+    "id": 44,
+    "labelEn": "greek_myth",
+    "label": "希腊神话",
+    "tag": "myth",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/greek_myth/cover.webp"
+  },
+  {
+    "id": 45,
+    "labelEn": "western_fantasy",
+    "label": "西式魔幻",
+    "tag": "myth",
+    "cover": "https://nfg-web-assets.cdnfg.com/dramaclaw/western_fantasy/cover.webp"
+  }
+]

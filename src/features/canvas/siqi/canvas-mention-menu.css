@@ -1,0 +1,24 @@
+/* Tokens copied from SIQI globals.css for menus portalled outside the canvas. */
+.siqi-components.canvas-resource-mention-menu,
+.siqi-components.canvas-mention-hover-preview {
+    --canvas-mention-menu-max-height: 320px;
+    --canvas-mention-search-height: 38px;
+    --canvas-mention-item-height: 38px;
+    --canvas-mention-hover-preview-size: 160px;
+    --canvas-mention-gallery-card-min: 80px;
+    --canvas-mention-gallery-detail-width: 232px;
+    --r-md: 8px;
+    --color-neutral-950: oklch(0.145 0.005 286);
+}
+
+.siqi-components.canvas-resource-mention-menu {
+    --canvas-composer-surface: var(--popover);
+    --canvas-composer-control-surface: var(--canvas-node-field-bg, var(--popover));
+    --canvas-composer-control-hover: var(--hover);
+    position: fixed;
+    z-index: var(--z-tooltip);
+    border-color: var(--canvas-node-border, var(--line));
+    font-family: var(--font-ui);
+    box-shadow: var(--shadow-pop);
+    pointer-events: auto;
+}

@@ -1,0 +1,8 @@
+{
+  "video": ["mp4", "flv", "ts", "avi", "mov", "wmv", "mkv"],
+  "managedMedia": ["mp4", "flv", "ts", "avi", "mov", "wmv", "mkv", "webm", "m4v", "mpg", "mpeg", "3gp", "png", "jpg", "jpeg", "webp", "gif", "bmp", "tif", "tiff", "avif", "heic", "mp3", "wav", "m4a", "aac", "flac", "ogg", "opus"],
+  "overrides": {
+    "face-swap-video": { "video": ["mp4"], "image": ["jpg", "jpeg", "png"] },
+    "lip-sync": { "video": ["mp4"], "audio": ["mp3", "aac", "wav", "m4a", "flac"] }
+  }
+}

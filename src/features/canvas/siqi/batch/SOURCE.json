@@ -1,0 +1,38 @@
+[
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\components\\canvas\\canvas-batch-table-node.tsx",
+    "sha256": "7c0da6d62b97e31d56cadbcb7918a20aa4a58681c9f03eec586fdece7cf33af9",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\batch\\canvas-batch-table-node.tsx",
+    "adaptations": "原表格、行列操作、虚拟滚动和回调保留；导入、主题及素材地址接宿主；React Flow 动态端口和离屏代理端口、滚动回调适配；结构化分镜按钮接宿主图事务。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-batch-table.ts",
+    "sha256": "a39487f1ace4ebbfcd103a6cd46ca87853176e8fa99c9e0327fcabc6998d88d2",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\batch\\canvas-batch-table.ts",
+    "adaptations": "原行列归一化及引用规则迁入；nanoid 使用宿主 crypto.randomUUID；输入签名增加操作、文字单元格和角色实际引用/版本。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-batch-references.ts",
+    "sha256": "1f09428272371bcc65755f5827a215c54ae651a1b6e63bcced867814ebd20312",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\batch\\canvas-batch-references.ts",
+    "adaptations": "保留原算法；类型导入改为宿主适配 DTO。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-batch-window.ts",
+    "sha256": "214ab3d1ab36ffe9eb50446e677e44e6b0ba2cb83a444ea5aaee1506877fb3db",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\batch\\canvas-batch-window.ts",
+    "adaptations": "保留原算法；类型导入改为宿主适配 DTO。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-batch-row-equality.ts",
+    "sha256": "07fe3566ce5b52b9990f2f8495b22494d5cb2ad1353f202e6b7204ef10cc164c",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\batch\\canvas-batch-row-equality.ts",
+    "adaptations": "原引用比较迁入本地类型；增加角色引用签名以同步角色库变化。"
+  },
+  {
+    "source": "E:\\Cursor\\SIQI Design\\web\\src\\lib\\canvas\\canvas-batch-input-signature.ts",
+    "sha256": "22edb90971d58dbaf56b314e0c67110dec8c0b9b4533c28e2feb2900fbe37615",
+    "target": "E:\\projects\\应用\\canvasHub\\open-storyboard-canvas\\src\\features\\canvas\\siqi\\batch\\canvas-batch-input-signature.ts",
+    "adaptations": "原素材上传身份重写规则保留；重写签名时保留宿主追加的操作/单元格/角色字段。"
+  }
+]

@@ -1,0 +1,103 @@
+@import './siqi-source.css';
+
+/* SIQI component variables resolve within the host canvas and its portalled tools. */
+:where(.siqi-components, .canvas-themed-surface, .ant-dropdown, .ant-popover, .ant-modal-root, .ant-message) {
+  --foreground: rgb(var(--text-rgb));
+  --background: var(--canvas-node-bg);
+  --fg: var(--foreground);
+  --bg: var(--canvas-node-field-bg);
+  --dock-surface: var(--canvas-node-menu-bg);
+  --dock-border: var(--line-strong);
+  --dock-radius: var(--r-lg);
+  --dock-item-radius: var(--r-md);
+  --muted-foreground: rgb(var(--text-muted-rgb));
+  --popover-foreground: rgb(var(--text-rgb));
+  --popover: var(--canvas-node-menu-bg);
+  --surface-hover: var(--canvas-node-field-bg);
+  --surface-active: var(--canvas-node-field-bg);
+  --border: rgb(var(--border-rgb));
+  --workspace-border: var(--line);
+  --workspace-border-strong: var(--line-strong);
+  --workspace-surface: var(--canvas-node-menu-bg);
+  --media-surface: var(--canvas-node-media-bg);
+  --card-surface: var(--canvas-node-field-bg);
+  --workspace-surface-strong: rgb(var(--elevated-rgb));
+  --workspace-accent: rgb(var(--accent-rgb));
+  --cn-text: rgb(var(--text-rgb));
+  --cn-muted: rgb(var(--text-muted-rgb));
+  --cn-faint: rgb(var(--text-subtle-rgb));
+  --text-secondary: rgb(var(--text-muted-rgb));
+  --destructive: rgb(var(--danger-rgb));
+  --canvas-composer-surface: var(--canvas-node-bg);
+  --canvas-composer-edge: rgb(var(--border-rgb));
+  --canvas-composer-control-hover: var(--hover);
+  --canvas-composer-control-surface: var(--canvas-node-field-bg);
+  --control-selected-bg: rgb(var(--text-rgb) / .08);
+  --control-selected-fg: rgb(var(--text-rgb));
+  --control-focus-ring: rgb(var(--accent-rgb) / .4);
+  --ring: var(--control-focus-ring);
+  --btn-solid-bg: var(--primary-bg);
+  --btn-solid-fg: var(--primary-fg);
+  --button-disabled-opacity: .42;
+  --canvas-mention-chip-height: 22px;
+  --canvas-mention-chip-preview-size: 18px;
+  --canvas-mention-chip-gap: .12em;
+  --canvas-mention-chip-padding-inline: .16em;
+  --canvas-mention-chip-offset-y: .14em;
+  --color-neutral-0: #fff;
+  --btn-outline-border: rgb(var(--border-rgb));
+  --warning: rgb(var(--warning-rgb));
+  --button-radius: 8px;
+  --r-xs: 3px;
+  --r-sm: 6px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-full: 999px;
+  --stroke-1: 1px;
+  --stroke-2: 2px;
+  --stroke-3: 3px;
+  --space-half: 2px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --fs-micro: 10px;
+  --fs-tiny: 11px;
+  --fs-caption: 12px;
+  --fs-label: 12px;
+  --fs-ui: 13px;
+  --fs-body: 14px;
+  --fs-heading: 16px;
+  --motion-instant: 120ms;
+  --motion-dur-fast: 180ms;
+  --motion-fast: var(--dur-1);
+  --motion-state: var(--dur-2);
+  --motion-ease-out: cubic-bezier(.2,.8,.2,1);
+  --elevation-overlay: 0 16px 48px rgb(0 0 0 / .25);
+  --elevation-panel: 0 8px 32px rgb(0 0 0 / .22);
+  --shadow-sm: var(--shadow-pop);
+  --shadow-md: var(--shadow-pop);
+  --shadow-lg: var(--shadow-float);
+  --z-tooltip: 14900;
+  --z-dialog-popover: 14500;
+  --z-max: var(--z-tooltip);
+  --z-modal: 11030;
+  --z-modal-overlay: 11040;
+}
+
+.canvas-node-toolbar-menu {
+  background: var(--popover);
+  color: var(--popover-foreground);
+}
+
+.canvas-node-toolbar-menu-style {
+  width: min(640px, calc(100vw - 32px));
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+}

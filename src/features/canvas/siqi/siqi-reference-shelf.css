@@ -1,0 +1,226 @@
+div.canvas-node-composer-references {
+    --canvas-composer-control-hover: color-mix(in srgb, var(--foreground) 8%, transparent);
+    --canvas-composer-control-surface: color-mix(in srgb, var(--foreground) 5%, transparent);
+    --canvas-reference-chip-size: 13px;
+    --canvas-reference-actions-width: 93px;
+    --color-neutral-800: oklch(0.269 0.006 286);
+    --color-neutral-950: oklch(0.145 0.005 286);
+    --r-md: 2px;
+    --shadow-sm: 0 1px 2px rgba(20, 20, 32, 0.06), 0 2px 8px rgba(20, 20, 32, 0.04);
+    padding-bottom: 2px;
+}
+
+    .canvas-node-composer-references > .canvas-node-composer-references-track {
+        align-items: center;
+        gap: 2px;
+        padding-block: 0.5px;
+    }
+
+    .canvas-node-reference-chip {
+        overflow: hidden;
+    }
+
+    .canvas-node-reference-chip,
+    .canvas-node-reference-add {
+        width: var(--canvas-reference-chip-size);
+        height: var(--canvas-reference-chip-size);
+        flex: none;
+        border-radius: var(--r-md);
+        background: var(--canvas-composer-control-surface);
+    }
+
+    /* Keep the thumbnail at 13px; only its actions expand within the scrollable row. */
+    .canvas-node-reference-chip:is(:hover, :focus-within) {
+        width: var(--canvas-reference-actions-width);
+    }
+
+    .canvas-node-reference-add {
+        display: grid;
+        place-items: center;
+        color: color-mix(in srgb, var(--cn-text) 65%, transparent);
+        transition: background-color var(--motion-instant) ease-out;
+    }
+
+    .canvas-node-reference-add > svg {
+        width: 8px;
+        height: 8px;
+    }
+
+    .canvas-node-reference-add:hover {
+        background: var(--canvas-composer-control-hover);
+    }
+
+    .canvas-node-reference-add:focus-visible,
+    .canvas-node-reference-chip:is([data-connection-hover-replace="true"], [data-drop-target="true"]) {
+        outline: var(--stroke-2) solid var(--control-focus-ring);
+        outline-offset: calc(-1 * var(--stroke-2));
+        z-index: 1;
+    }
+
+    .canvas-node-reference-chip[data-dragging="true"] {
+        opacity: 0.58;
+    }
+
+    .canvas-node-reference-drag-handle {
+        position: absolute;
+        inset: 0 auto auto 15px;
+        z-index: 2;
+        display: grid;
+        width: 13px;
+        height: 13px;
+        place-items: center;
+        border: 0;
+        border-radius: var(--r-md) 0 var(--r-xs) 0;
+        background: var(--color-neutral-800);
+        padding: 0;
+        color: var(--color-neutral-0);
+        opacity: 0;
+        pointer-events: none;
+        cursor: grab;
+        transition: opacity var(--motion-instant) ease-out;
+    }
+
+    .canvas-node-reference-chip:is(:hover, :focus-within) :is(.canvas-node-reference-drag-handle, .canvas-node-reference-label, .canvas-node-reference-remove) {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .canvas-node-reference-drag-handle:focus-visible {
+        outline: var(--stroke-2) solid var(--control-focus-ring);
+        outline-offset: calc(var(--stroke-2) * -1);
+    }
+
+    .canvas-node-reference-drag-handle:active {
+        cursor: grabbing;
+    }
+
+    .canvas-node-reference-drag-handle > svg,
+    .canvas-node-reference-remove > svg,
+    .canvas-node-reference-preview-hint > svg {
+        width: 8px;
+        height: 8px;
+    }
+
+    /* 序号贴在缩略图左上角，半透明暗底保证在任意图片上都可读。 */
+    .canvas-node-reference-order {
+        position: absolute;
+        z-index: 1;
+        top: 0;
+        left: 0;
+        display: grid;
+        min-width: 5px;
+        height: 5px;
+        place-items: center;
+        border-radius: var(--r-xs);
+        background: color-mix(in srgb, var(--color-neutral-950) 64%, transparent);
+        padding-inline: 0.5px;
+        color: var(--color-neutral-0);
+        font-size: 5px;
+        font-weight: 600;
+        line-height: 1;
+        font-variant-numeric: tabular-nums;
+        pointer-events: none;
+    }
+
+    .canvas-node-reference-preview {
+        position: relative;
+        display: block;
+        width: var(--canvas-reference-chip-size);
+        height: var(--canvas-reference-chip-size);
+        overflow: hidden;
+        border: 0;
+        border-radius: var(--r-md);
+        background: transparent;
+        padding: 0;
+        cursor: zoom-in;
+    }
+
+    .canvas-node-reference-preview:focus-visible {
+        outline: var(--stroke-2) solid var(--control-focus-ring);
+        outline-offset: var(--stroke-1);
+    }
+
+    .canvas-node-reference-preview-hint {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: color-mix(in srgb, var(--color-neutral-950) 44%, transparent);
+        color: var(--color-neutral-0);
+        opacity: 0;
+        transition: opacity var(--motion-dur-fast) var(--motion-ease-out);
+        pointer-events: none;
+    }
+
+    .canvas-node-reference-chip:hover .canvas-node-reference-preview-hint,
+    .canvas-node-reference-preview:focus-visible .canvas-node-reference-preview-hint {
+        opacity: 1;
+    }
+
+    .canvas-node-reference-label {
+        position: absolute;
+        inset: 0 15px auto 30px;
+        z-index: 1;
+        display: flex;
+        height: 13px;
+        align-items: center;
+        gap: 2px;
+        overflow: hidden;
+        border: 0;
+        border-radius: 0 0 var(--r-md) var(--r-md);
+        background: color-mix(in srgb, var(--color-neutral-950) 80%, transparent);
+        padding-inline: 2px;
+        color: var(--color-neutral-0);
+        opacity: 0;
+        pointer-events: none;
+        cursor: pointer;
+        font-size: 9px;
+        font-weight: 500;
+        line-height: 1;
+        white-space: nowrap;
+    }
+
+    .canvas-node-reference-label:focus-visible {
+        outline: var(--stroke-2) solid var(--control-focus-ring);
+        outline-offset: calc(var(--stroke-2) * -1);
+    }
+
+    .canvas-node-reference-remove {
+        position: absolute;
+        z-index: 1;
+        top: 0;
+        left: 80px;
+        display: grid;
+        width: 13px;
+        height: 13px;
+        place-items: center;
+        border: var(--stroke-1) solid;
+        border-radius: var(--r-full);
+        padding: 0;
+        opacity: 0;
+        pointer-events: none;
+        box-shadow: var(--shadow-sm);
+        transition:
+            opacity var(--motion-dur-fast) var(--motion-ease-out),
+            background-color var(--motion-dur-fast) var(--motion-ease-out),
+            color var(--motion-dur-fast) var(--motion-ease-out);
+    }
+
+    @media (hover: none) {
+        .canvas-node-reference-chip {
+            width: var(--canvas-reference-actions-width);
+        }
+
+        .canvas-node-reference-chip :is(.canvas-node-reference-drag-handle, .canvas-node-reference-label, .canvas-node-reference-remove) {
+            opacity: 1;
+            pointer-events: auto;
+        }
+    }
+
+
+@media (prefers-reduced-motion: reduce) {
+    .canvas-node-reference-chip,
+    .canvas-node-reference-drag-handle {
+        transition: none;
+    }
+}

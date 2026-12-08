@@ -1,0 +1,11 @@
+.react-flow:has([data-siqi-emotion-overlay]) {
+  --r-md: 8px;
+  --r-2xl: 16px;
+  --dock-item-radius: var(--r-md);
+  --dock-radius-tight: var(--r-2xl);
+}
+
+.react-flow:has([data-siqi-emotion-overlay]) .canvas-safe-overlay:not([data-siqi-emotion-panel]) {
+  visibility: hidden !important;
+  pointer-events: none;
+}

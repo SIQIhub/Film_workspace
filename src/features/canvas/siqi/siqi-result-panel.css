@@ -1,0 +1,15 @@
+.siqi-result-panel {
+    /* Tokens consumed by SIQI's angle scene, its sliders and the lighting controls. */
+    --bg: var(--canvas-node-field-bg);
+    --fg: rgb(var(--text-rgb));
+    --dock-border: transparent;
+    --r-xs: 4px;
+    --r-md: 8px;
+    --r-sm: var(--r-md);
+    --r-xl: var(--r-lg);
+    --r-2xl: 16px;
+    --dock-item-radius: var(--r-md);
+    --fs-title: var(--fs-heading);
+    --z-dialog: 400;
+}
+

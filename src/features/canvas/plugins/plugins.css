@@ -1,0 +1,17 @@
+.canvas-plugin-surface {
+  --fs-micro: 11px; --fs-tiny: 12px; --fs-label: 13px;
+  --r-sm: 6px; --r-md: 8px; --r-lg: 12px; --z-toast: 1500;
+  --foreground-muted: rgb(var(--text-muted-rgb));
+  --border-subtle: var(--line);
+  --status-warning: rgb(var(--warning-rgb)); --status-error: rgb(var(--danger-rgb));
+  --status-info: rgb(var(--accent-rgb)); --status-success: rgb(var(--success-rgb));
+  --workspace-accent: rgb(var(--text-rgb));
+  color: rgb(var(--text-rgb)); font-family: var(--font-ui, inherit); font-size: 13px;
+}
+.canvas-plugin-controls { width: 360px; max-width: calc(100vw - 100px); padding: 14px; display: flex; flex-direction: column; gap: 12px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--canvas-node-bg); box-shadow: var(--shadow-pop); }
+.canvas-plugin-primary { flex: 1; display: inline-flex; justify-content: center; align-items: center; gap: 8px; min-height: 36px; border-radius: 8px; background: var(--primary-bg); color: var(--primary-fg); font-size: 13px; cursor: pointer; }
+.canvas-plugin-primary:disabled { opacity: .45; cursor: not-allowed; }
+.canvas-plugin-controls button, .canvas-plugin-controls a { flex-shrink: 0; }
+.canvas-plugin-report { background: var(--canvas-node-bg); color: rgb(var(--text-rgb)); }
+.canvas-plugin-model { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--canvas-node-bg); color: rgb(var(--text-rgb)); padding: 6px 8px; font: inherit; font-size: 12px; }
+.art-critique-modal .ant-modal-container { background: var(--canvas-node-bg); color: rgb(var(--text-rgb)); }

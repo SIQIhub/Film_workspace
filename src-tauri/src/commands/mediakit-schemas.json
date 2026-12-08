@@ -1,0 +1,1393 @@
+{
+  "analyze-video-storyline": {
+    "domain": "video",
+    "parameters": {
+      "properties": {
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "enable_snapshot": {
+          "type": "boolean"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "video_urls": {
+          "items": {
+            "format": "media-to-vid",
+            "type": "string"
+          },
+          "maxItems": 30,
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "video_urls"
+      ],
+      "type": "object"
+    }
+  },
+  "drama-recap": {
+    "domain": "video",
+    "parameters": {
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "erase_mode"
+            ]
+          },
+          "then": {
+            "properties": {
+              "erase_subtitle": {
+                "const": true
+              }
+            },
+            "required": [
+              "erase_subtitle"
+            ]
+          }
+        }
+      ],
+      "properties": {
+        "batch_count": {
+          "maximum": 100,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "drama_recap_config": {
+          "properties": {
+            "auto_generate_recap": {
+              "type": "boolean"
+            },
+            "enable_repeat_match": {
+              "type": "boolean"
+            },
+            "pause_time": {
+              "maximum": 1000,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "prefer_speed": {
+              "type": "boolean"
+            },
+            "style": {
+              "maxLength": 500,
+              "type": "string"
+            },
+            "text_length": {
+              "maximum": 5000,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "text_speed": {
+              "maximum": 2,
+              "minimum": 0.5,
+              "type": "number"
+            }
+          },
+          "type": "object"
+        },
+        "drama_script_task_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "erase_mode": {
+          "enum": [
+            "standard"
+          ],
+          "type": "string"
+        },
+        "erase_subtitle": {
+          "type": "boolean"
+        },
+        "media_output_destination": {
+          "type": "string"
+        },
+        "miniseries_edit": {
+          "properties": {
+            "hint": {
+              "maxLength": 20,
+              "type": "string"
+            },
+            "template": {
+              "enum": [
+                "热门短剧1",
+                "热门短剧2",
+                "热门短剧3",
+                "热门短剧4",
+                "热门短剧5"
+              ],
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "recap_text": {
+          "maxLength": 5000,
+          "type": "string"
+        },
+        "speaker_config": {
+          "properties": {
+            "voice_type": {
+              "enum": [
+                "Yunxi",
+                "Yunjian",
+                "Yunfeng",
+                "Yunyi",
+                "Yunjie",
+                "Yunze",
+                "Yunye",
+                "Xiaoxiao",
+                "Xiaochen",
+                "Xiaohan",
+                "Xiaomo"
+              ],
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "subtitle_config": {
+          "properties": {
+            "align_type": {
+              "type": "integer"
+            },
+            "alpha": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            "background_border_size": {
+              "minimum": 0,
+              "type": "number"
+            },
+            "background_color": {
+              "type": "string"
+            },
+            "border_color": {
+              "type": "string"
+            },
+            "border_width": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "bottom_right_x": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "bottom_right_y": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "disable_subtitle": {
+              "type": "boolean"
+            },
+            "font_color": {
+              "type": "string"
+            },
+            "font_size": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "font_type": {
+              "enum": [
+                "sy_black",
+                "pm_zhengdao"
+              ],
+              "type": "string"
+            },
+            "line_max_width": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            "top_left_x": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "top_left_y": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "typesetting": {
+              "enum": [
+                0,
+                1
+              ],
+              "type": "integer"
+            }
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "drama_script_task_id"
+      ],
+      "type": "object"
+    }
+  },
+  "drama-script": {
+    "domain": "video",
+    "parameters": {
+      "properties": {
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "output_language": {
+          "enum": [
+            "",
+            "zh-CN",
+            "en-US"
+          ],
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "return_pkg": {
+          "type": "boolean"
+        },
+        "video_urls": {
+          "items": {
+            "format": "media-to-vid",
+            "type": "string"
+          },
+          "maxItems": 100,
+          "minItems": 1,
+          "type": "array"
+        },
+        "voice_language": {
+          "enum": [
+            "",
+            "zh-CN",
+            "en-US",
+            "ja-JP",
+            "id-ID",
+            "es-MX",
+            "pt-BR",
+            "de-DE",
+            "fr-FR",
+            "ko-KR",
+            "fil-PH",
+            "ms-MY",
+            "th-TH",
+            "ar-SA",
+            "it-IT",
+            "bn-BD",
+            "el-GR",
+            "nl-NL",
+            "ru-RU",
+            "tr-TR",
+            "vi-VN",
+            "pl-PL",
+            "ro-RO",
+            "ne-NP",
+            "uk-UA",
+            "yue-CN"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "video_urls"
+      ],
+      "type": "object"
+    }
+  },
+  "enhance-image": {
+    "domain": "image",
+    "parameters": {
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "tool_version": {
+                "const": "standard"
+              }
+            },
+            "required": [
+              "tool_version"
+            ]
+          },
+          "then": {
+            "properties": {
+              "multiple": {
+                "maximum": 8
+              },
+              "target_height": {
+                "maximum": 6144
+              },
+              "target_width": {
+                "maximum": 6144
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "tool_version": {
+                "const": "professional"
+              }
+            },
+            "required": [
+              "tool_version"
+            ]
+          },
+          "then": {
+            "properties": {
+              "multiple": {
+                "maximum": 30
+              },
+              "target_height": {
+                "maximum": 10240
+              },
+              "target_width": {
+                "maximum": 10240
+              }
+            }
+          }
+        }
+      ],
+      "properties": {
+        "generative_enhance_mode": {
+          "enum": [
+            "generative_first",
+            "fidelity_first"
+          ],
+          "type": "string"
+        },
+        "image_url": {
+          "format": "media-to-url",
+          "type": "string"
+        },
+        "multiple": {
+          "maximum": 30,
+          "minimum": 1,
+          "type": "number"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "target_height": {
+          "maximum": 10240,
+          "minimum": 64,
+          "type": "integer"
+        },
+        "target_width": {
+          "maximum": 10240,
+          "minimum": 64,
+          "type": "integer"
+        },
+        "tool_version": {
+          "enum": [
+            "standard",
+            "professional"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "image_url"
+      ],
+      "type": "object"
+    }
+  },
+  "enhance-video-generative": {
+    "domain": "video",
+    "parameters": {
+      "properties": {
+        "bitrate": {
+          "maximum": 150000,
+          "minimum": 10,
+          "type": "integer"
+        },
+        "bitrate_level": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "type": "string"
+        },
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "fps": {
+          "maximum": 120,
+          "minimum": 15,
+          "type": "number"
+        },
+        "media_output_destination": {
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "resolution": {
+          "enum": [
+            "720p",
+            "1080p",
+            "2k",
+            "4k"
+          ],
+          "type": "string"
+        },
+        "video_url": {
+          "format": "media-to-vid",
+          "type": "string"
+        }
+      },
+      "required": [
+        "video_url"
+      ],
+      "type": "object"
+    }
+  },
+  "erase-image": {
+    "domain": "image",
+    "parameters": {
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "standard_scene": {
+                "const": "selected_area_erase"
+              },
+              "tool_version": {
+                "const": "standard"
+              }
+            },
+            "required": [
+              "standard_scene",
+              "tool_version"
+            ]
+          },
+          "then": {
+            "anyOf": [
+              {
+                "required": [
+                  "selected_area"
+                ]
+              },
+              {
+                "required": [
+                  "mask_url"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "properties": {
+        "image_url": {
+          "format": "media-to-url",
+          "type": "string"
+        },
+        "mask_url": {
+          "format": "media-to-url",
+          "type": "string"
+        },
+        "output_format": {
+          "enum": [
+            "png",
+            "jpeg",
+            "webp"
+          ],
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "selected_area": {
+          "properties": {
+            "bottom_right_x": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            "bottom_right_y": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            "top_left_x": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            "top_left_y": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            }
+          },
+          "required": [
+            "top_left_x",
+            "top_left_y",
+            "bottom_right_x",
+            "bottom_right_y"
+          ],
+          "type": "object"
+        },
+        "standard_erase_text": {
+          "type": "string"
+        },
+        "standard_scene": {
+          "enum": [
+            "full_screen_text_erase",
+            "full_screen_icon_erase",
+            "selected_area_erase"
+          ],
+          "type": "string"
+        },
+        "tool_version": {
+          "enum": [
+            "standard"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "image_url"
+      ],
+      "type": "object"
+    }
+  },
+  "erase-video-subtitle": {
+    "domain": "video",
+    "parameters": {
+      "properties": {
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "media_output_destination": {
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "video_url": {
+          "format": "media-to-vid",
+          "type": "string"
+        }
+      },
+      "required": [
+        "video_url"
+      ],
+      "type": "object"
+    }
+  },
+  "erase-video-subtitle-pro": {
+    "domain": "video",
+    "parameters": {
+      "properties": {
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "erase_ratio_location": {
+          "items": {
+            "properties": {
+              "bottom_right_x": {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              },
+              "bottom_right_y": {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              },
+              "top_left_x": {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              },
+              "top_left_y": {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              }
+            },
+            "required": [
+              "top_left_x",
+              "top_left_y",
+              "bottom_right_x",
+              "bottom_right_y"
+            ],
+            "type": "object"
+          },
+          "maxItems": 20,
+          "minItems": 0,
+          "type": "array"
+        },
+        "media_output_destination": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "Subtitle",
+            "Text"
+          ],
+          "type": "string"
+        },
+        "model_version": {
+          "enum": [
+            "v4",
+            "v5"
+          ],
+          "type": "string"
+        },
+        "output_encode_mode": {
+          "enum": [
+            "Quality",
+            "Size"
+          ],
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "subtitle_filter": {
+          "properties": {
+            "center_offset_ratio": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            "max_text_height_ratio": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            "min_text_height_ratio": {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            }
+          },
+          "type": "object"
+        },
+        "time_segment_filter": {
+          "properties": {
+            "mode": {
+              "enum": [
+                "skip",
+                "selected"
+              ],
+              "type": "string"
+            },
+            "segments": {
+              "items": {
+                "properties": {
+                  "end_time": {
+                    "minimum": 0,
+                    "type": "number"
+                  },
+                  "erase_ratio_location": {
+                    "items": {
+                      "properties": {
+                        "bottom_right_x": {
+                          "maximum": 1,
+                          "minimum": 0,
+                          "type": "number"
+                        },
+                        "bottom_right_y": {
+                          "maximum": 1,
+                          "minimum": 0,
+                          "type": "number"
+                        },
+                        "top_left_x": {
+                          "maximum": 1,
+                          "minimum": 0,
+                          "type": "number"
+                        },
+                        "top_left_y": {
+                          "maximum": 1,
+                          "minimum": 0,
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "top_left_x",
+                        "top_left_y",
+                        "bottom_right_x",
+                        "bottom_right_y"
+                      ],
+                      "type": "object"
+                    },
+                    "maxItems": 20,
+                    "minItems": 0,
+                    "type": "array"
+                  },
+                  "start_time": {
+                    "minimum": 0,
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "start_time",
+                  "end_time"
+                ],
+                "type": "object"
+              },
+              "minItems": 1,
+              "type": "array"
+            }
+          },
+          "required": [
+            "mode",
+            "segments"
+          ],
+          "type": "object"
+        },
+        "video_url": {
+          "format": "media-to-vid",
+          "type": "string"
+        }
+      },
+      "required": [
+        "video_url"
+      ],
+      "type": "object"
+    }
+  },
+  "face-swap-video": {
+    "domain": "video",
+    "parameters": {
+      "properties": {
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "face_mappings": {
+          "items": {
+            "properties": {
+              "target_face_url": {
+                "format": "media-to-url",
+                "type": "string"
+              }
+            },
+            "required": [
+              "target_face_url"
+            ],
+            "type": "object"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "type": "array"
+        },
+        "media_output_destination": {
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "video_url": {
+          "format": "media-to-url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "video_url",
+        "face_mappings"
+      ],
+      "type": "object"
+    }
+  },
+  "martencode-video": {
+    "domain": "video",
+    "parameters": {
+      "properties": {
+        "audio": {
+          "properties": {
+            "bitrate_kbps": {
+              "maximum": 500,
+              "minimum": 10,
+              "type": "integer"
+            },
+            "bitrate_mode": {
+              "enum": [
+                "cbr",
+                "cae"
+              ],
+              "type": "string"
+            },
+            "channels": {
+              "enum": [
+                1,
+                2
+              ],
+              "type": "integer"
+            },
+            "codec": {
+              "enum": [
+                "aac"
+              ],
+              "type": "string"
+            },
+            "sample_rate": {
+              "enum": [
+                8000,
+                11025,
+                12000,
+                16000,
+                22050,
+                24000,
+                32000,
+                44100,
+                48000,
+                64000,
+                88200,
+                96000
+              ],
+              "type": "integer"
+            },
+            "volume_integrated_loudness": {
+              "maximum": -5,
+              "minimum": -70,
+              "type": "number"
+            },
+            "volume_loudness_range": {
+              "maximum": 20,
+              "minimum": 1,
+              "type": "number"
+            },
+            "volume_method": {
+              "enum": [
+                "2Pass"
+              ],
+              "type": "string"
+            },
+            "volume_true_peak": {
+              "maximum": 0,
+              "minimum": -9,
+              "type": "number"
+            }
+          },
+          "required": [
+            "codec",
+            "sample_rate",
+            "bitrate_mode",
+            "bitrate_kbps"
+          ],
+          "type": "object"
+        },
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "container_format": {
+          "enum": [
+            "MP4",
+            "FLV",
+            "MPEGTS"
+          ],
+          "type": "string"
+        },
+        "media_output_destination": {
+          "type": "string"
+        },
+        "metadata_add_tags": {
+          "items": {
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "metadata_keep_tags": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "video": {
+          "properties": {
+            "bitrate_crf": {
+              "maximum": 51,
+              "minimum": 0,
+              "type": "number"
+            },
+            "bitrate_kbps": {
+              "maximum": 50000,
+              "minimum": 10,
+              "type": "integer"
+            },
+            "bitrate_mode": {
+              "enum": [
+                "crf",
+                "abr",
+                "cbr"
+              ],
+              "type": "string"
+            },
+            "codec": {
+              "enum": [
+                "h264",
+                "h265"
+              ],
+              "type": "string"
+            },
+            "fps": {
+              "maximum": 240,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "fps_mode": {
+              "enum": [
+                "vfr",
+                "cfr"
+              ],
+              "type": "string"
+            },
+            "is_hdr_to_sdr": {
+              "type": "boolean"
+            },
+            "scale_height": {
+              "maximum": 4320,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "scale_long": {
+              "maximum": 4320,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "scale_mode": {
+              "enum": [
+                0,
+                1,
+                2
+              ],
+              "type": "integer"
+            },
+            "scale_short": {
+              "maximum": 4320,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "scale_type": {
+              "enum": [
+                0,
+                1,
+                2
+              ],
+              "type": "integer"
+            },
+            "scale_width": {
+              "maximum": 4320,
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "codec",
+            "bitrate_mode",
+            "bitrate_kbps"
+          ],
+          "type": "object"
+        },
+        "video_url": {
+          "format": "media-to-vid",
+          "type": "string"
+        }
+      },
+      "required": [
+        "video_url",
+        "container_format",
+        "video"
+      ],
+      "type": "object"
+    }
+  },
+  "matte-greenscreen-video": {
+    "domain": "video",
+    "parameters": {
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "background_color"
+            ]
+          },
+          "then": {
+            "properties": {
+              "format": {
+                "const": "MP4"
+              }
+            },
+            "required": [
+              "format"
+            ]
+          }
+        }
+      ],
+      "properties": {
+        "background_color": {
+          "enum": [
+            "black",
+            "white",
+            "green"
+          ],
+          "type": "string"
+        },
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "format": {
+          "enum": [
+            "MOV",
+            "WEBM",
+            "MP4"
+          ],
+          "type": "string"
+        },
+        "media_output_destination": {
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "video_url": {
+          "format": "media-to-vid",
+          "type": "string"
+        }
+      },
+      "required": [
+        "video_url"
+      ],
+      "type": "object"
+    }
+  },
+  "matte-portrait-video": {
+    "domain": "video",
+    "parameters": {
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "background_color"
+            ]
+          },
+          "then": {
+            "properties": {
+              "format": {
+                "const": "MP4"
+              }
+            },
+            "required": [
+              "format"
+            ]
+          }
+        }
+      ],
+      "properties": {
+        "background_color": {
+          "enum": [
+            "black",
+            "white",
+            "green"
+          ],
+          "type": "string"
+        },
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "format": {
+          "enum": [
+            "MOV",
+            "WEBM",
+            "MP4"
+          ],
+          "type": "string"
+        },
+        "media_output_destination": {
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "video_url": {
+          "format": "media-to-vid",
+          "type": "string"
+        }
+      },
+      "required": [
+        "video_url"
+      ],
+      "type": "object"
+    }
+  },
+  "remove-image-background": {
+    "domain": "image",
+    "parameters": {
+      "properties": {
+        "contour_color": {
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "type": "string"
+        },
+        "contour_size": {
+          "maximum": 100,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "image_url": {
+          "format": "media-to-url",
+          "type": "string"
+        },
+        "need_contour": {
+          "type": "boolean"
+        },
+        "need_crop_background": {
+          "type": "boolean"
+        },
+        "output_format": {
+          "enum": [
+            "png",
+            "jpeg",
+            "webp"
+          ],
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "scene": {
+          "enum": [
+            "general",
+            "human",
+            "product"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "image_url",
+        "scene"
+      ],
+      "type": "object"
+    }
+  },
+  "segment-scenes": {
+    "domain": "video",
+    "parameters": {
+      "properties": {
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "enable_clip_fade": {
+          "type": "boolean"
+        },
+        "max_duration": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "min_duration": {
+          "minimum": 0,
+          "type": "number"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "return_segment_videos": {
+          "type": "boolean"
+        },
+        "segment_threshold": {
+          "maximum": 100,
+          "minimum": 0,
+          "type": "number"
+        },
+        "video_url": {
+          "format": "media-to-vid",
+          "type": "string"
+        }
+      },
+      "required": [
+        "video_url"
+      ],
+      "type": "object"
+    }
+  },
+  "separate-voice": {
+    "domain": "audio",
+    "parameters": {
+      "anyOf": [
+        {
+          "required": [
+            "video_url"
+          ]
+        },
+        {
+          "required": [
+            "audio_url"
+          ]
+        }
+      ],
+      "properties": {
+        "audio_url": {
+          "format": "media-to-vid",
+          "type": "string"
+        },
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "media_output_destination": {
+          "type": "string"
+        },
+        "output_format": {
+          "enum": [
+            "aac",
+            "mp3",
+            "wav",
+            "m4a",
+            "flac"
+          ],
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "scene": {
+          "enum": [
+            "Audio",
+            "Drama",
+            "Music",
+            "Narrate"
+          ],
+          "type": "string"
+        },
+        "video_url": {
+          "format": "media-to-vid",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    }
+  },
+  "lip-sync": {
+    "domain": "video",
+    "parameters": {
+      "type": "object",
+      "required": [
+        "video_url",
+        "audio_url"
+      ],
+      "properties": {
+        "callback_args": {
+          "type": "string"
+        },
+        "callback_url": {
+          "type": "string"
+        },
+        "client_token": {
+          "type": "string"
+        },
+        "media_output_destination": {
+          "type": "string"
+        },
+        "queue_id": {
+          "type": "string"
+        },
+        "video_url": {
+          "format": "media-to-url",
+          "type": "string"
+        },
+        "audio_url": {
+          "format": "media-to-url",
+          "type": "string"
+        },
+        "enable_video_loop": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

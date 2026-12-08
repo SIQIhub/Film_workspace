@@ -1,0 +1,171 @@
+{
+  "sourceRoot": "E:\\Cursor\\SIQI Design",
+  "sourceCommit": "732b7c37100028300be9075cfc1e30c16333e18a",
+  "license": "SIQI-LICENSE",
+  "round2Audit": {
+    "date": "2026-11-28",
+    "localRuntimeServer": "No implementation found in the SIQI source checkout. The source supplies signed framefield-local-runtime v2 browser clients; models and service remain external dependencies.",
+    "conversionSourceLimits": "media-conversion-node.tsx returns video_not_ready for video and model_missing for cutout. Cloud MediaKit depth and image-tools background removal are separate provider operations, not local conversion implementations.",
+    "hostRuntimePreflight": "runtime/adapter.ts now consumes the copied model status APIs before sending an original for inference; it does not download or install models.",
+    "critiqueRecovery": "execution.ts and stageRecovery.ts adapt the source nine-stage bound to host generation history, recover only exact owned successful receipts, and keep unresolved submissions blocked. SIQI account billing/lease APIs were not copied or simulated.",
+    "reportPortability": "Source report UI has no independent file import/export operation. Reports remain node payloads in the existing project save/import/export path."
+  },
+  "files": [
+    {
+      "source": "web/src/services/art-critique-execution.ts",
+      "sourceSha256": "664f782767c8d630181f4f54a10cc11b5f9526f9b3955ea19989a33623aba96d",
+      "target": "ai-art-critique/execution.ts",
+      "adaptation": "Source exact stage dispatch and nine-call ceiling; host model, project/run ownership, durable generation history and no duplicate unknown submissions."
+    },
+    {
+      "source": "web/src/services/approved-tool-execution.ts",
+      "sourceSha256": "a3f2e1d02a0226d76117d3b5874ad92c8e33ffdcc5387070a3ed91ae096b0485",
+      "target": "ai-art-critique/stageRecovery.ts",
+      "adaptation": "Source inspected for existing-stage reuse and ownership semantics. Host-owned recovery adapter only; private creation-runs billing/lease/backend code is not copied."
+    },
+    {
+      "source": "web/src/lib/media-conversion/contracts.ts",
+      "sourceSha256": "a1c615537bec0e0b46ba13527b61b8e5081890c6b440fd0f2f324b75b224e96f",
+      "target": "media-conversion/contracts.ts",
+      "adaptation": "Original contracts and pixel algorithms; host data-only source port and run identity field."
+    },
+    {
+      "source": "web/src/lib/media-conversion/local-converter.ts",
+      "sourceSha256": "cfa055583d468624c50cd99e60fb12fb09f665eaa25171df2bc67679ddc5a393",
+      "target": "media-conversion/local-converter.ts",
+      "adaptation": "Original contracts and pixel algorithms; host data-only source port and run identity field."
+    },
+    {
+      "source": "web/src/components/canvas/nodes/media-conversion-node.tsx",
+      "sourceSha256": "6e2cfb28a28e392cb2a4203087bfe9156a02b58708907c73e807312a8ff7bfd9",
+      "target": "media-conversion/SourceContent.tsx",
+      "adaptation": "Original operation picker/preview toggle/status; execution and persistence adapted separately; current NodeFrame and SafeNodeToolbar shell."
+    },
+    {
+      "source": "web/src/lib/art-critique/annotation.ts",
+      "sourceSha256": "c7d799aa163bc53d5d23cdbf50bf08419f40ea9bc1dc8fbd604697f478a9edea",
+      "target": "ai-art-critique/source/annotation.ts",
+      "adaptation": "Original rubric, parsing, geometry, pipeline; host model adapter and data-only source type imports."
+    },
+    {
+      "source": "web/src/lib/art-critique/contracts.ts",
+      "sourceSha256": "404ddf0cbf106e3b41b3161887560271614b72de3845b94db7b82dcaf033bed7",
+      "target": "ai-art-critique/source/contracts.ts",
+      "adaptation": "Original rubric, parsing, geometry, pipeline; host model adapter and data-only source type imports."
+    },
+    {
+      "source": "web/src/lib/art-critique/pipeline-messages.ts",
+      "sourceSha256": "9caf2377dbd9aebb4a1cd75784fceb64d438bf5a8e95d5ec00dba0c3058bbdd4",
+      "target": "ai-art-critique/source/pipeline-messages.ts",
+      "adaptation": "Original rubric, parsing, geometry, pipeline; host model adapter and data-only source type imports."
+    },
+    {
+      "source": "web/src/lib/art-critique/pipeline-parse.ts",
+      "sourceSha256": "d74aa69e9573d7267795d55eb13913e236ff205a423cf94a1e0780ff2c11d8a9",
+      "target": "ai-art-critique/source/pipeline-parse.ts",
+      "adaptation": "Original rubric, parsing, geometry, pipeline; host model adapter and data-only source type imports."
+    },
+    {
+      "source": "web/src/lib/art-critique/pipeline.ts",
+      "sourceSha256": "62fa6de908cbdd7880dd4f8c50f88bfd53e7fe85cf0197221840dd97c0c533e8",
+      "target": "ai-art-critique/source/pipeline.ts",
+      "adaptation": "Original rubric, parsing, geometry, pipeline; host model adapter and data-only source type imports."
+    },
+    {
+      "source": "web/src/lib/art-critique/review.ts",
+      "sourceSha256": "7fe9490ae6cbe16067cd7f8106a94a7c78d2f98a70a03df9a41cd7d3d9192899",
+      "target": "ai-art-critique/source/review.ts",
+      "adaptation": "Original rubric, parsing, geometry, pipeline; host model adapter and data-only source type imports."
+    },
+    {
+      "source": "web/src/lib/art-critique/rubrics.ts",
+      "sourceSha256": "4ba2307ffc64e4fd2c65d3231f2fa80c2def9d230efda15a1747e4a72baea5b2",
+      "target": "ai-art-critique/source/rubrics.ts",
+      "adaptation": "Original rubric, parsing, geometry, pipeline; host model adapter and data-only source type imports."
+    },
+    {
+      "source": "web/src/components/canvas/art-critique/ai-art-critique-report.tsx",
+      "sourceSha256": "8f46721e6e627a8bd9c74dfa5a67a0f1f6c816e44f952a4ea5800ea03c2a2720",
+      "target": "ai-art-critique/source/ai-art-critique-report.tsx",
+      "adaptation": "Original report components; current theme tokens and existing clipboard adapter."
+    },
+    {
+      "source": "web/src/components/canvas/art-critique/ai-art-critique-modal.tsx",
+      "sourceSha256": "93e82f0b9962a7a31be2580c14aa0c979b1617c10dad07ce585cd9e1f61a5d80",
+      "target": "ai-art-critique/AiArtCritiqueModal.tsx",
+      "adaptation": "Original report modal content; host task/model APIs; SIQI private payment UI omitted rather than faked; current modal/theme."
+    },
+    {
+      "source": "web/src/components/canvas/nodes/ai-art-critique-node.tsx",
+      "sourceSha256": "1cd134477c20a332dddc4889a11c89aa2b5559a5dbe6b07337132c960f7fef97",
+      "target": "ai-art-critique/SourceNodeContent.tsx",
+      "adaptation": "Original node content, status and report entry; host-derived inputs and plugin state."
+    },
+    {
+      "source": "web/src/i18n/messages/areas/canvasA/zh-CN.ts",
+      "sourceSha256": "a32a9abe6e1d6cb4e6a1bf263e539c406f32033406c1ad79692a2e35f134fa42",
+      "target": "ai-art-critique/translations.ts",
+      "adaptation": "Copied artCritique Chinese strings only; mapped status texts to host capabilities."
+    },
+    {
+      "source": "web/src/lib/progress-fill.ts",
+      "sourceSha256": "1e462dfef1039a9edf86e5bbd7cf1b9938b54733ffba000481fbdf3664f22442",
+      "target": "ai-art-critique/progressFill.ts",
+      "adaptation": "Unchanged progress transform helper."
+    },
+    {
+      "source": "web/src/services/local-runtime-session.ts",
+      "sourceSha256": "59a4f8032b6871a045cc16be7d77ac95c9768e0641445e396f2587cbfcd30cfb",
+      "target": "media-conversion/runtime/local-runtime-session.ts",
+      "adaptation": "Source safe session and conversion protocol; local imports, existing browser IndexedDB API replaces idb convenience wrapper; no auto-connect or runtime install."
+    },
+    {
+      "source": "web/src/services/local-runtime.ts",
+      "sourceSha256": "e3496fc43c88965b2bbce5519fd1bdf0b164154baa762f3dc235d885b4673b77",
+      "target": "media-conversion/runtime/local-runtime.ts",
+      "adaptation": "Source safe session and conversion protocol; local imports, existing browser IndexedDB API replaces idb convenience wrapper; no auto-connect or runtime install."
+    },
+    {
+      "source": "web/src/services/depth-runtime.ts",
+      "sourceSha256": "766d85b7424173ef226c7bb8df01afa57dc2c4b3437967c8b6d9e862f117f5fd",
+      "target": "media-conversion/runtime/depth-runtime.ts",
+      "adaptation": "Source safe session and conversion protocol; local imports, existing browser IndexedDB API replaces idb convenience wrapper; no auto-connect or runtime install."
+    },
+    {
+      "source": "web/src/services/lineart-runtime.ts",
+      "sourceSha256": "9ec1bc54e464346dcb4c667e9ca5e2b268dee546614a263df9cb212c8d894d7d",
+      "target": "media-conversion/runtime/lineart-runtime.ts",
+      "adaptation": "Source safe session and conversion protocol; local imports, existing browser IndexedDB API replaces idb convenience wrapper; no auto-connect or runtime install."
+    },
+    {
+      "source": "web/src/services/pose-runtime.ts",
+      "sourceSha256": "b262fe69f84d147b512b218a88329f29daceb6afbbc78e8a23c39a41b9de01bc",
+      "target": "media-conversion/runtime/pose-runtime.ts",
+      "adaptation": "Source safe session and conversion protocol; local imports, existing browser IndexedDB API replaces idb convenience wrapper; no auto-connect or runtime install."
+    },
+    {
+      "source": "web/node_modules/json-canonicalize/src/canonicalize.ts",
+      "sourceSha256": "09b4d0370989d18b6976428ab36e3e6ef44a04b5095740ef8b99009dcb1b4b8c",
+      "target": "media-conversion/runtime/canonicalize/canonicalize.ts",
+      "adaptation": "Vendor source dependency with original MIT license."
+    },
+    {
+      "source": "web/node_modules/json-canonicalize/src/serializer.ts",
+      "sourceSha256": "775308b6531ba738d136e4cd49fa700914a08855f4bd53f5bf768bece33b67a9",
+      "target": "media-conversion/runtime/canonicalize/serializer.ts",
+      "adaptation": "Vendor source dependency with original MIT license."
+    },
+    {
+      "source": "web/test/ai-art-critique.test.ts",
+      "sourceSha256": "a1fa3b8f20d4417a5c3a3878c7cce849b523673ee02d3837618c07e0fd99f312",
+      "target": "ai-art-critique/source-regressions.test.ts",
+      "adaptation": "Source algorithm regressions adapted from Bun to Vitest; source-only application registry tests replaced by host bridge tests."
+    },
+    {
+      "source": "web/test/media-conversion.test.ts",
+      "sourceSha256": "e03efb1533e11e7c757685bfc3a253ef77aea3b2ae90fc9776b526157bb48eb4",
+      "target": "media-conversion/pixels.test.ts",
+      "adaptation": "Source algorithm regressions adapted from Bun to Vitest; source-only application registry tests replaced by host bridge tests."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+/* SIQI internals use the current image-node palette, including portalled dialogs. */
+.pose-library-modal {
+  --text-primary: rgb(var(--text-rgb)); --text-secondary: rgb(var(--text-muted-rgb)); --text-tertiary: rgb(var(--text-subtle-rgb));
+  --library-surface: var(--canvas-node-field-bg); --library-surface-hover: var(--hover); --library-selected-stroke: var(--line-strong); --library-cover-surface: var(--canvas-node-media-bg);
+  --border: var(--line); --card-radius: var(--r-lg); --radius-md: var(--r-md); --radius-sm: var(--r-sm);
+  --color-neutral-900: #191919; --color-neutral-0: #ffffff; --skeleton-surface: var(--canvas-node-field-bg); --foreground: rgb(var(--text-rgb));
+  --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px; --space-6: 24px;
+  --fs-heading: 15px; --fs-ui: 13px; --fs-caption: 12px; --fs-label: 11px; --focus-ring-width: 2px;
+  --control-selected-border: var(--line-strong); --control-selected-bg: var(--hover); --control-selected-fg: rgb(var(--text-rgb));
+  font-family: var(--font-ui); font-size: 13px; color: rgb(var(--text-rgb));
+}
+.pose-library-modal .ant-modal-container { background: var(--canvas-node-menu-bg); color: rgb(var(--text-rgb)); }
+.pose-library-modal .ant-modal-title, .pose-library-modal .ant-modal-header { background: var(--canvas-node-menu-bg); }
+.pose-admin { display: flex; flex-direction: column; gap: 16px; }
+.pose-admin-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-right: 30px; }
+.pose-admin-header h2 { margin: 0; font-size: 15px; font-weight: 600; }
+.pose-admin-stat { display: flex; align-items: baseline; gap: 10px; padding: 12px; border-radius: var(--r-md); background: var(--canvas-node-field-bg); }
+.pose-admin-stat span, .pose-admin-stat small { color: rgb(var(--text-muted-rgb)); font-size: 12px; }.pose-admin-stat strong { font-size: 17px; }
+.pose-admin-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }.pose-admin-filters > .ant-input-affix-wrapper { width: 240px; max-width: 100%; }
+.pose-admin-table { min-width: 0; }.pose-pagination { margin-top: 16px; justify-content: flex-end; }.pose-row-actions { display: flex; gap: 6px; justify-content: center; }
+.pose-status { font-size: 12px; color: rgb(var(--text-muted-rgb)); }.pose-status--error { color: var(--danger, #db6e6e); }
+.pose-callout { padding: 10px 12px; border-radius: var(--r-md); background: var(--canvas-node-field-bg); font-size: 12px; }.pose-callout[role=alert] { color: var(--danger, #db6e6e); }
+.pose-empty { display: flex; flex-direction: column; gap: 12px; align-items: center; justify-content: center; min-height: 120px; color: rgb(var(--text-muted-rgb)); font-size: 13px; }
+.pose-library-modal .ant-table, .pose-library-modal .ant-table-cell { font-family: var(--font-ui); font-size: 13px; }
+.pose-library-modal .ant-table-wrapper { overflow: hidden; }

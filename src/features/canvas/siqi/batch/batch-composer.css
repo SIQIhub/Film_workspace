@@ -1,0 +1,17 @@
+/* Keep the image composer shell while giving every batch control its full width. */
+.node-composer.node-composer--batch .node-composer__bar {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.node-composer.node-composer--batch .node-composer__params {
+  flex: 1 0 auto;
+}
+
+.node-composer.node-composer--batch .node-composer__params > *,
+.node-composer.node-composer--batch .node-composer__bar > button {
+  flex: none;
+  max-width: none;
+  white-space: nowrap;
+}
